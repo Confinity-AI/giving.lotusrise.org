@@ -1,10 +1,10 @@
 :HL["/_next/static/chunks/3t0bde4mr3fuo.css","style"]
 :HL["/_next/static/chunks/1oqphxhv0b1sb.css","style"]
-:HL["/_next/static/chunks/0dxr_fhupkexr.css","style"]
+:HL["/_next/static/chunks/1jheijj5dhjmw.css","style"]
 :HL["/_next/static/chunks/1la_yib2u0evc.css","style"]
 :HL["/_next/static/chunks/3_dw9p_sn__vg.css","style"]
 :HL["/_next/static/chunks/22ulfw4osyhno.css","style"]
 :HL["/_next/static/media/68d403cf9f2c68c5-s.p.012bmydply3go.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/797e433ab948586e-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"slug","param":{"type":"oc","key":"guides/fcra-for-small-nonprofits","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"7V0pwGh8dy0Yqj9WZk-TH"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"slug","param":{"type":"oc","key":"guides/fcra-for-small-nonprofits","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"H2XCKE0Javib5tbaiC9X2"}
