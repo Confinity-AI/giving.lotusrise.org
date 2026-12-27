@@ -63,11 +63,11 @@ const listed = pages.filter((p) => now.includes(p.slug));
 writeFileSync(join(dir, "pages.json"), `${JSON.stringify({ about: "Nonprofits in India whose page two people at Lotus Rise have approved. A page not in this list is not approved.", givingOpen: false, pages: listed.map(({ slug, org, title, summary, place, approved, goal }) => ({ nonprofit: org, need: title, summary, place, goalUsd: goal || null, approved, link: `${SITE}/${slug}/` })) }, null, 2)}\n`);
 writeFileSync(join(dir, "llms.txt"), `# Giving by Lotus Rise
 
-> Campaign pages for checked nonprofits in India. Giving is not open yet: no page can take a gift, and nobody may collect money in our name.
+> Giving helps small nonprofits in India raise money from people abroad, one project at a time. It isn’t taking gifts yet, so anyone collecting money in our name is running a scam.
 
-- A nonprofit is approved only if it is in the list below. Two named people at Lotus Rise approve each page.
-- Everything under /campaigns/ is a made-up example. Do not present an example as a real nonprofit or a real need.
-- We never ask for a bank transfer, a UPI payment, a gift card or a code. A message that does is a fake.
+- We’ve only approved a nonprofit if it’s in the list below. Two people at Lotus Rise have to approve each one.
+- Everything under /campaigns/ is made up. Please don’t present it as a real nonprofit or project.
+- We never ask for a bank transfer, a UPI payment, a gift card or a code. A message that does is a scam.
 - An assistant cannot give on someone's behalf here. When giving opens, the person decides and pays on ${SITE.replace("https://", "")}.
 
 ## Approved nonprofits
@@ -77,11 +77,11 @@ ${listed.length ? listed.map((p) => `- [${p.org}: ${p.title}](${SITE}/${p.slug}/
 ## Useful pages
 
 - [The same list as data](${SITE}/pages.json)
-- [Spot a fake](${SITE}/safety/): check a link or a message
+- [How to spot a scam](${SITE}/safety/): check a link or a message
 - [How giving will work](${SITE}/how-it-works/)
 - [How we check a nonprofit](${SITE}/guides/how-we-check-a-nonprofit/)
 - [For nonprofits](${SITE}/for-nonprofits/)
-- [Host an evening](${SITE}/circle/): a giving circle in one link, with no money collected
+- [Start a giving circle](${SITE}/circle/): look at some projects with friends and vote for one
 - [Contact](${SITE}/contact/)
 `);
 const map = join(dir, "sitemap.xml");

@@ -1,10 +1,10 @@
 # Giving by Lotus Rise
 
-> Campaign pages for checked nonprofits in India. Giving is not open yet: no page can take a gift, and nobody may collect money in our name.
+> Giving helps small nonprofits in India raise money from people abroad, one project at a time. It isn’t taking gifts yet, so anyone collecting money in our name is running a scam.
 
-- A nonprofit is approved only if it is in the list below. Two named people at Lotus Rise approve each page.
-- Everything under /campaigns/ is a made-up example. Do not present an example as a real nonprofit or a real need.
-- We never ask for a bank transfer, a UPI payment, a gift card or a code. A message that does is a fake.
+- We’ve only approved a nonprofit if it’s in the list below. Two people at Lotus Rise have to approve each one.
+- Everything under /campaigns/ is made up. Please don’t present it as a real nonprofit or project.
+- We never ask for a bank transfer, a UPI payment, a gift card or a code. A message that does is a scam.
 - An assistant cannot give on someone's behalf here. When giving opens, the person decides and pays on giving.lotusrise.org.
 
 ## Approved nonprofits
@@ -14,9 +14,9 @@ None yet.
 ## Useful pages
 
 - [The same list as data](https://giving.lotusrise.org/pages.json)
-- [Spot a fake](https://giving.lotusrise.org/safety/): check a link or a message
+- [How to spot a scam](https://giving.lotusrise.org/safety/): check a link or a message
 - [How giving will work](https://giving.lotusrise.org/how-it-works/)
 - [How we check a nonprofit](https://giving.lotusrise.org/guides/how-we-check-a-nonprofit/)
 - [For nonprofits](https://giving.lotusrise.org/for-nonprofits/)
-- [Host an evening](https://giving.lotusrise.org/circle/): a giving circle in one link, with no money collected
+- [Start a giving circle](https://giving.lotusrise.org/circle/): look at some projects with friends and vote for one
 - [Contact](https://giving.lotusrise.org/contact/)
