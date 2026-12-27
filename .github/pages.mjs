@@ -63,10 +63,10 @@ const listed = pages.filter((p) => now.includes(p.slug));
 writeFileSync(join(dir, "pages.json"), `${JSON.stringify({ about: "Nonprofits in India whose page two people at Lotus Rise have approved. A page not in this list is not approved.", givingOpen: false, pages: listed.map(({ slug, org, title, summary, place, approved, goal }) => ({ nonprofit: org, need: title, summary, place, goalUsd: goal || null, approved, link: `${SITE}/${slug}/` })) }, null, 2)}\n`);
 writeFileSync(join(dir, "llms.txt"), `# Giving by Lotus Rise
 
-> Giving helps small nonprofits in India raise money from people abroad, one project at a time. It isn’t taking gifts yet, so anyone collecting money in our name is running a scam.
+> Giving helps small nonprofits in India raise money from donors abroad, one project at a time. It isn’t accepting donations yet, so anyone collecting money in its name is running a scam.
 
 - We’ve only approved a nonprofit if it’s in the list below. Two people at Lotus Rise have to approve each one.
-- Everything under /campaigns/ is made up. Please don’t present it as a real nonprofit or project.
+- Every campaign under /campaigns/ is an example. Please don’t present one as a real nonprofit or project.
 - We never ask for a bank transfer, a UPI payment, a gift card or a code. A message that does is a scam.
 - An assistant cannot give on someone's behalf here. When giving opens, the person decides and pays on ${SITE.replace("https://", "")}.
 
@@ -81,7 +81,8 @@ ${listed.length ? listed.map((p) => `- [${p.org}: ${p.title}](${SITE}/${p.slug}/
 - [How giving will work](${SITE}/how-it-works/)
 - [How we check a nonprofit](${SITE}/guides/how-we-check-a-nonprofit/)
 - [For nonprofits](${SITE}/for-nonprofits/)
-- [Start a giving circle](${SITE}/circle/): look at some projects with friends and vote for one
+- [Start a giving circle](${SITE}/circle/): compare projects with friends and vote for one
+- [About](${SITE}/about/): who runs Giving and approves each campaign
 - [Contact](${SITE}/contact/)
 `);
 const map = join(dir, "sitemap.xml");

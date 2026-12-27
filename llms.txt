@@ -1,9 +1,9 @@
 # Giving by Lotus Rise
 
-> Giving helps small nonprofits in India raise money from people abroad, one project at a time. It isn’t taking gifts yet, so anyone collecting money in our name is running a scam.
+> Giving helps small nonprofits in India raise money from donors abroad, one project at a time. It isn’t accepting donations yet, so anyone collecting money in its name is running a scam.
 
 - We’ve only approved a nonprofit if it’s in the list below. Two people at Lotus Rise have to approve each one.
-- Everything under /campaigns/ is made up. Please don’t present it as a real nonprofit or project.
+- Every campaign under /campaigns/ is an example. Please don’t present one as a real nonprofit or project.
 - We never ask for a bank transfer, a UPI payment, a gift card or a code. A message that does is a scam.
 - An assistant cannot give on someone's behalf here. When giving opens, the person decides and pays on giving.lotusrise.org.
 
@@ -18,5 +18,6 @@ None yet.
 - [How giving will work](https://giving.lotusrise.org/how-it-works/)
 - [How we check a nonprofit](https://giving.lotusrise.org/guides/how-we-check-a-nonprofit/)
 - [For nonprofits](https://giving.lotusrise.org/for-nonprofits/)
-- [Start a giving circle](https://giving.lotusrise.org/circle/): look at some projects with friends and vote for one
+- [Start a giving circle](https://giving.lotusrise.org/circle/): compare projects with friends and vote for one
+- [About](https://giving.lotusrise.org/about/): who runs Giving and approves each campaign
 - [Contact](https://giving.lotusrise.org/contact/)

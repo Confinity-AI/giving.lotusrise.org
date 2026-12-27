@@ -66,6 +66,11 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://giving.lotusrise.org/about/</loc>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
 <loc>https://giving.lotusrise.org/circle/</loc>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
