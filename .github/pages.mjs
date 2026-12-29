@@ -11,6 +11,20 @@ const SOURCE = process.env.PAGES_SOURCE || "https://firestore.googleapis.com/v1/
 const esc = (t) => String(t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const line = (t, n) => String(t ?? "").replace(/\s+/g, " ").trim().slice(0, n);
 
+// Keep the public launcher in step with the private review service. A new release stays closed
+// until the two identities exist AND the feedback rules allow this single readiness record to be read.
+const availability = join(dir, "feedback-status.json");
+const marker = "https://firestore.googleapis.com/v1/projects/giving-by-lotus-rise/databases/(default)/documents/feedbackConfig/availability";
+try {
+  const response = await fetch(marker, { signal: AbortSignal.timeout(10000) });
+  if (!response.ok && ![403, 404].includes(response.status)) throw new Error(`HTTP ${response.status}`);
+  const enabled = response.ok && (await response.json()).fields?.enabled?.booleanValue === true;
+  writeFileSync(availability, JSON.stringify({ enabled }) + "\n");
+} catch (error) {
+  if (!existsSync(availability)) writeFileSync(availability, '{"enabled":false}\n');
+  console.warn(`Could not refresh feedback availability: ${error.message}`);
+}
+
 // A failed or partial read must never look like "everything was taken down".
 const docs = [];
 let token = "";
